@@ -1,3 +1,3 @@
 * Get Started 
 * Problems Evoked and Solutions
-* Methods
+* [Methods](https://github.com/AdrianPerera/FinalYearProject/wiki/Methods)

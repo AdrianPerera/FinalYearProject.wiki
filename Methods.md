@@ -46,5 +46,4 @@ React drawer and stack are the methods used here in this project. And they have 
       `</Drawer.Navigator>`
 
     `</NavigationContainer>`
-  `);`
-`}`
+  `);}`

@@ -21,11 +21,6 @@ At the beginning of the project there were some minor issues with the gradle ver
 3. read the compatible android gradle plugin and gradle version and changed them in the build.gradle file and gradle.properties file to 4.0.0 and 6.1.1 . 
 4. Then ran the command  `npx react-native run-android`
 
-### This kind of a warning arises and needs to be taken care of 
-
-WARNING: The specified Android SDK Build Tools version (28.0.3) is ignored, as it is below the minimum supported version (29.0.2) for Android Gradle Plugin 4.0.0.
-Android SDK Build Tools 29.0.2 will be used.
-To suppress this warning, remove "buildToolsVersion '28.0.3'" from your build.gradle file, as each version of the Android Gradle Plugin now has a default version of the build tools.
 
 ### When trying to use the package react-native-router-flux you need to install the prerequisite libraries first, to get them working 
 

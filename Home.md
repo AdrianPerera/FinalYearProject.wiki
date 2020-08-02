@@ -41,11 +41,11 @@ while building up the App another set of community components had to be included
 
 `npm install native-base --save`
 
-`react-native link native-base` _(this command will link the package installed to the project you are working on)_
+`react-native link native-base` _(this command will link the package installed to the project you are working on but in the recent version it is deprecated)_
 
 ### And there are some peer dependencies which needed 
 
-`npm install react-native-vector-icons`
+`npm install react-native-vector-icons @react-native-community/masked-view @react-navigation/native @react-navigation/stack`
 
 `react-native link react-native-vector-icons`
 

@@ -14,6 +14,8 @@ Stop:
 Start:
 `sc start intelhaxm`
 
+***
+
 At the beginning of the project there were some minor issues with the gradle version and android plugin. Here are the steps taken
 
 1. Deleted build.gradle file and failed
@@ -22,7 +24,7 @@ At the beginning of the project there were some minor issues with the gradle ver
 4. Then ran the command  `npx react-native run-android`
 
 
-### When trying to use the package react-native-router-flux you need to install the prerequisite libraries first, to get them working 
+### When trying to use the package react-native-router-flux(_Later I changed it to react-navigation_) you need to install the prerequisite libraries first, to get them working 
 
 `react-native-screens  by yarn add react-native-screens`
 
@@ -53,3 +55,5 @@ and to the android/app/build file the following lines were added
 `apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"`
 
 And the gradle compiled successfully without giving any error.
+
+> react-native-router-flux is later deprecated in the project by using react-navigation package. I used it since it is gives the flexibility to handle many navigation methods (stack,Drawer,Tab).

@@ -26,3 +26,6 @@
     `npm i @react-navigation/native @react-navigation/stack @react-native-community/masked-view  native-base @babel/core`
 
 > If any other error occurs , read the console log and **install the missing packages** in your project
+
+> to start project via usb-debugging  
+  ` expo start --localhost --android`

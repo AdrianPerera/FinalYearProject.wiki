@@ -33,7 +33,7 @@ React drawer and stack are the methods used here in this project. And they have 
 
     `<NavigationContainer independent={true}>`
 
-      `<Drawer.Navigator drawerStyle={style.drawer} backBehavior='initialRoute' drawerType='front' minSwipeDistance={70}>`
+      `<Drawer.Navigator drawerStyle={style.drawer} backBehavior='history' drawerType='front' minSwipeDistance={70}>`
 
         `<Drawer.Screen name="landingTab" component={LandingTab}  options={{ title:'Profile Details' }} />`
 
@@ -47,3 +47,9 @@ React drawer and stack are the methods used here in this project. And they have 
 
     `</NavigationContainer>`
   `);}`
+
+
+## Logout navigation from nested navigator to root navigator
+   Doesn't wanna use navigation.navigate since it is stacking up the route navigator with new 'auth' scene
+
+   `navigation.reset({ index: 0, routes: [{ name: 'auth' }] });`

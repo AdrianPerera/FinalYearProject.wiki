@@ -23,9 +23,10 @@
 
     `expo install expo-splash-screen`
 
-    `npm i @react-navigation/native @react-navigation/stack @react-native-community/masked-view  native-base --save @babel/core`
+    `npm i @react-navigation/native @react-navigation/stack @react-native-community/masked-view  native-base react-native-paper --save @babel/core`
 
 > If any other error occurs , read the console log and **install the missing packages** in your project
+
 
 > to start project via usb-debugging  
   ` expo start --localhost --android`

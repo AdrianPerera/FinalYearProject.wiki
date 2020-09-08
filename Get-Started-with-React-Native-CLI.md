@@ -57,3 +57,34 @@ and to the android/app/build file the following lines were added
 And the gradle compiled successfully without giving any error.
 
 > react-native-router-flux is later deprecated in the project by using react-navigation package. I used it since it is gives the flexibility to handle many navigation methods (stack,Drawer,Tab).
+
+
+@react-native-comunity/AsyncStorage package was installed, and for android some configurations had to be added manually
+
+[refer documentation](https://react-native-community.github.io/async-storage/docs/link#android)
+
+And a problem evoked 
+`> Task :app:mergeExtDexDebug FAILED`
+if this is the case then add the following line to your /android/app/build.gradle file
+
+`compileOptions {`
+
+    `sourceCompatibility JavaVersion.VERSION_1_8`
+
+    `targetCompatibility JavaVersion.VERSION_1_8`
+
+`}`
+
+`defaultConfig {`
+    `applicationId "xxxxx"`
+    `minSdkVersion rootProject.ext.minSdkVersion`
+    `targetSdkVersion rootProject.ext.targetSdkVersion`
+    `versionCode 1`
+    `versionName "1.0"`
+
+    `multiDexEnabled true //add this line`
+
+`}`
+
+`}`
+
